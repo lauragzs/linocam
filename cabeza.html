@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Cabecera Portal UAGRM</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        
+        <script src="https://perfil.uagrm.edu.bo/plugins/jquery/3.6.0/jquery.min.js"></script>
+
+        <style>
+            body {
+                background-color:#004080;
+                margin:0;
+                padding:0;
+            }
+            button {
+                position: absolute;
+                margin: auto;
+                padding: 0.25rem 0.375rem;
+                bottom: 0;
+            }
+            svg {
+                width: 0.75rem;
+                height: 0.75rem;
+                margin-right: 0.125rem;
+            }
+            @media screen and (min-width: 640px) {
+                button {
+                    display: none;
+                }
+            }
+        </style>
+        
+        <script>
+            function toggleMenu() {
+                // Obtenemos el frameset del padre.
+                var frameset = parent.document.getElementById("main-frameset");
+                
+                // Si el frameset no existe, salimos.
+                if (!frameset) return;
+
+                var button = document.getElementById("toggle-menu");
+                
+                // Obtenemos el atributo 'cols' y eliminamos cualquier espacio en blanco al inicio o final.
+                var cols = frameset.getAttribute("cols").trim(); 
+                
+                // Lógica de alternancia: Comprobamos si la primera columna (el menú) tiene ancho "0".
+                if (cols.startsWith("0,")) { 
+                    // Estado actual: OCULTO. Acción: MOSTRAR
+                    frameset.setAttribute("cols", "200,*");
+                    button.innerHTML = `
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+                        </svg>
+                        Ocultar menú`;
+                } else {
+                    // Estado actual: MOSTRADO ("200,*"). Acción: OCULTAR
+                    frameset.setAttribute("cols", "0,*");
+                    button.innerHTML = `
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+                        </svg>
+                        Ver menú`;
+                }
+            }
+            
+            // Inicialización para dispositivos pequeños (mobile first: el menú se oculta al cargar)
+            document.addEventListener('DOMContentLoaded', (event) => {
+                 if (window.screen && window.screen.width <= 640) {
+                     toggleMenu();
+                 }
+            });
+        </script>
+    </head>
+    <body>
+        <button id="toggle-menu" onclick="toggleMenu()">
+            <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+            </svg>
+            Ocultar menú
+        </button>
+        <table width="100%" border="0">
+            <tr> 
+                <td width="62%"></td>
+                <td width="12%"><div align="right"><img src="img/est11.jpg" width="102" height="75"></div></td>
+                <td width="10%"><div align="right"><img src="img/est31.jpg" width="78" height="91"></div></td>
+                <td width="16%"><div align="right"><img src="img/est21.jpg" width="116" height="81"></div></td>
+            </tr>
+        </table>
+    </body>
+</html>

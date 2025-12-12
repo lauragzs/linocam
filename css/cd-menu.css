@@ -1,0 +1,39 @@
+body {
+    background: #2A3964;
+    font-family: Verdana;
+    padding-top: 20px;
+}
+
+h4 {
+    color: #B8D8F8;
+    text-align: center;
+}
+a {
+    color: #2A3964;
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    padding: 6px 8px;
+    text-decoration: none;
+}
+.primary {
+    background: #b5cde6;
+    color: #000066;
+}
+.primary:hover {
+    background: #dde8f4;
+}
+.secondary {
+    background: #484848;
+    color: #cccccc;
+}
+.secondary:hover {
+    background: #686868;
+}
+.outside {
+    background: #FFE7A1;
+}
+.outside:hover {
+    background: #FFD454;
+}

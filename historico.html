@@ -1,0 +1,370 @@
+
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>Histórico</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css">
+        <link rel="stylesheet" type="text/css" href="/css/ticket.css">
+    </head>
+    <style>
+        /*#invoice{
+    padding: 30px;
+}*/
+
+.invoice {
+    position: relative;
+    background-color: #FFF;
+    min-height: 680px;
+    padding: 15px
+}
+
+.invoice header {
+    padding: 10px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #3989c6
+}
+
+.invoice .company-details {
+    text-align: right
+}
+
+.invoice .company-details .name {
+    margin-top: 0;
+    margin-bottom: 0
+}
+
+.invoice .contacts {
+    margin-bottom: 20px
+}
+
+.invoice .invoice-to {
+    text-align: left
+}
+
+.invoice .invoice-to .to {
+    margin-top: 0;
+    margin-bottom: 0
+}
+
+.invoice .invoice-details {
+    text-align: right
+}
+
+.invoice .invoice-details .invoice-id {
+    margin-top: 0;
+    color: #3989c6
+}
+
+.invoice main {
+    padding-bottom: 50px
+}
+
+.invoice main .thanks {
+    margin-top: -100px;
+    font-size: 2em;
+    margin-bottom: 50px
+}
+
+.invoice main .notices {
+    padding-left: 6px;
+    border-left: 6px solid #3989c6
+}
+
+.invoice main .notices .notice {
+    font-size: 1.2em
+}
+
+.invoice table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin-bottom: 20px
+}
+
+.invoice table td,.invoice table th {
+    padding: 15px;
+    background: #eee;
+    border-bottom: 1px solid #fff
+}
+
+.invoice table th {
+    white-space: nowrap;
+    font-weight: 400;
+    font-size: 16px
+}
+
+.invoice table td h3 {
+    margin: 0;
+    font-weight: 400;
+    color: #3989c6;
+    font-size: 1.2em
+}
+
+.invoice table .qty,.invoice table .total,.invoice table .unit {
+    text-align: right;
+    font-size: 1.2em
+}
+
+.invoice table .qty,.invoice table .total,.invoice table .unit-left {
+    text-align: left;
+    font-size: 1.2em
+}
+
+
+.invoice table .no {
+    color: #fff;
+    font-size: 1.6em;
+    background: #3989c6
+}
+
+.invoice table .unit {
+    background: #ddd
+}
+
+.invoice table .unit-left {
+    background: #ddd
+}
+
+.invoice table .total {
+    background: #3989c6;
+    color: #fff
+}
+
+.invoice table tbody tr:last-child td {
+    border: none
+}
+
+.invoice table tfoot td {
+    background: 0 0;
+    border-bottom: none;
+    white-space: nowrap;
+    text-align: right;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    border-top: 1px solid #aaa
+}
+
+.invoice table tfoot tr:first-child td {
+    border-top: none
+}
+
+.invoice table tfoot tr:last-child td {
+    color: #3989c6;
+    font-size: 1.4em;
+    border-top: 1px solid #3989c6
+}
+
+/*.invoice table tfoot tr td:first-child {
+    border: none
+}*/
+
+.invoice footer {
+    width: 100%;
+    text-align: center;
+    color: #777;
+    border-top: 1px solid #aaa;
+    padding: 8px 0
+}
+
+@media print {
+    .invoice {
+        font-size: 11px!important;
+        overflow: hidden!important
+    }
+
+    .invoice footer {
+        position: absolute;
+        bottom: 10px;
+        page-break-after: always
+    }
+
+    .invoice>div:last-child {
+        page-break-before: always
+    }
+}
+    </style>
+    <body>
+        <div class="m-3" id="invoice">
+            <div class="toolbar hidden-print">
+                <div class="float-right">
+                    <button id="printInvoice" class="btn btn-info"><i class="fa fa-print"></i> Imprimir</button>
+                </div>
+                <h4>Histórico</h4>
+                <hr>
+            </div>
+            <div class="invoice overflow-auto">
+                <div style="min-width: 600px">
+                    <main>
+                        <div class="row contacts">
+                            <div class="col invoice-to">
+                                <div class="text-gray-light">ESTUDIANTE :</div>
+                                <h2 class="to">225099780</h2>
+                                <div class="address">LINO RODA CAMILA ANDREA</div>
+                            </div>
+                            <div class="col invoice-details">
+                                <h1 class="invoice-id">P.P.A.C. 56</h1>
+                                <div class="address">(148-1) PSICOLOGÍA</div>
+                            </div>
+                        </div>
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <thead>
+                                <tr>
+                                    <th class="text-left">NIVEL</th>
+                                    <th class="text-left">CARRERA</th>
+                                    <th class="text-left">MATERIA</th>
+                                    <th class="text-left">CR</th>
+                                    <th class="text-left">PERIODO</th>
+                                    <th class="text-right">NOTA</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">ANT100 - ANTROPOLOGIA CULTURAL</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-success text-white">51</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">BIO100 - BIOPSICOLOGIA</td>
+                                    <td class="text-left">3</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-success text-white">93</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">EST121 - ESTADISTICA I</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-success text-white">58</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">DEP112 - ESTRATEGIAS DE APRENDIZAJE</td>
+                                    <td class="text-left">3</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-danger text-white">45</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">FIL101 - FILOSOFIA</td>
+                                    <td class="text-left">3</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-success text-white">66</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">PSI101 - PSICOLOGIA I</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-danger text-white">34</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">CSO101 - SOCIOLOGIA</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">1-2025</td>
+                                                                <td class="unit bg-success text-white">59</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">2</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">ANT150 - ANTROPOLOGIA CULTURAL BOLIV.</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">2-2025</td>
+                                                                <td class="unit">INS</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">2</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">FIL150 - EPISTEMOLOGIA</td>
+                                    <td class="text-left">3</td>
+                                    <td class="text-left">2-2025</td>
+                                                                <td class="unit">INS</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">2</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">BIO150 - PSICOFISIOLOGIA</td>
+                                    <td class="text-left">3</td>
+                                    <td class="text-left">2-2025</td>
+                                                                <td class="unit">INS</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">1</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">PSI101 - PSICOLOGIA I</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">2-2025</td>
+                                                                <td class="unit">INS</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">2</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">PSI150 - PSICOLOGIA II</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">2-2025</td>
+                                                                <td class="unit">INS</td>
+                                                            </tr>
+                                                            <tr>
+                                    <td class="text-left">2</td>
+                                    <td class="text-left">148 - 1</td>
+                                    <td class="text-left">CSO150 - SOCIOLOGIA II</td>
+                                    <td class="text-left">5</td>
+                                    <td class="text-left">2-2025</td>
+                                                                <td class="unit">INS</td>
+                                                            </tr>
+                                                        </tbody>
+                        </table>
+                        <div class="notices">
+                            <div class="notice">
+                                <dl>
+                                    <dt>PPA = ∑ crédito de la materia x notas/ ∑ créditos</dt>
+                                    <dd>* se toma en cuenta las materias con nota cero</dd>
+                                    <dd>* se toma en cuenta todas las materias inscritas sin importar si tuvo mas de una carrera</dd>
+                                    <dt>PPAC = ∑ crédito de la materia x notas/ ∑ créditos</dt>
+                                    <dd>* se toma en cuenta las materias con nota cero</dd>
+                                    <dd>* se toma en cuenta las materias de una carrera</dd>
+                                    <dt>PPASC = ∑ crédito de la materia x notas/ ∑ créditos</dt>
+                                    <dd>* no se toma en cuenta las materias con nota cero</dd>
+                                </dl>
+                            </div>
+                        </div>
+                        <div class="notices">
+                            <div>AVISO:</div>
+                            <div class="notice">Documento no válido para trámites.</div>
+                        </div>
+                    </main>
+                </div>
+                <div></div>
+            </div>
+        </div>
+        <script src="/js/jquery-3.3.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+        <script type="text/javascript">
+            $(document).ready(function() {
+                $('#printInvoice').click(function() {
+                    $(this).attr('disabled', 'disabled');
+                    Popup($('.invoice')[0].outerHTML);
+                    function Popup(data) {
+                        window.print();
+                        $('#printInvoice').removeAttr('disabled');
+                        return true;
+                    }
+                });
+            });
+        </script>
+    </body>
+</html>

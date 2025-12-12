@@ -1,0 +1,839 @@
+body {
+	background-color:#F4F4F4;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size:70%;
+	margin:0;
+}
+a {
+	text-decoration:none;	
+}
+a:hover {
+	text-decoration:underline;	
+}
+.wrap {
+	background-color:#FFF;
+	clear:both;
+	height:auto;
+	margin:6px auto 6px auto;
+	overflow:hidden;
+	padding:4px;
+	width:1024px;
+	/*CURVYCORNERS
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;*/
+}
+/* :::::::::::::::::::::::::::::::: HEADER ::::::::::::::::::::::::::::::::: */
+.header {
+	background-color:#13377B;
+	height:auto;
+	overflow:hidden;
+	padding:4px;
+	width:1016px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.logo {
+	float:left;
+	width:160px;
+}
+.first_section {
+	float:left;
+	width:856px;
+}
+.first_section ul {
+	float:right;
+}
+.first_section li {
+	float:left;
+	list-style-type:none;
+}
+.first_section li img {
+	border:0;
+	float:left;
+	margin-right:5px;
+}
+.first_section a {
+    color:#FFFFFF;
+	display:block;
+	font-weight:bold;
+	padding:3px 10px;
+	text-align:center;
+}
+/* :::::::::::::::::::::::::::::::: FOOTER ::::::::::::::::::::::::::::::::: */
+.footer {
+	background-color:#F4F4F4;
+	color:#666;
+	height:52px;
+	margin-top:4px;
+	overflow:hidden;
+	padding:4px;
+	text-align:center;
+	width:1016px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+/* :::::::::::::::::::::::::::::: END FOOTER ::::::::::::::::::::::::::::::: */
+
+/* :::::::::::::::::::::::::: UNIVERSITY CONTENT ::::::::::::::::::::::::::: */
+.uni_content {
+	margin-top:4px;
+	height:auto;
+	overflow:hidden;
+	width:1024px;
+}
+/* NIVO SLIDER */
+.uni_content .nivoSlider {
+	float:left;
+	height:300px;
+	margin:1px;
+	overflow:hidden;
+	width:880px;
+}
+/* NEWS IMAGE */
+.uni_content .news_image {
+	border:1px solid #ccc;
+	float:right;
+	height:592px;
+	padding:4px;
+	overflow:hidden;
+	width:130px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.uni_content .news_image .scroll-wrapper {
+    height:560px;
+	margin:0 5px 0 5px;
+    overflow:hidden;
+	width:120px;
+}
+.uni_content .news_image .scroll-wrapper  .scroll-block {
+    height:560px;
+}
+.uni_content .news_image .scroll-wrapper  .scroll-block .block {
+	display:block;
+    padding: 0;
+    margin-bottom:6px;
+}
+.uni_content .news_image .scroll-wrapper  .scroll-block .block img {
+	border:1px solid #ccc;
+	width:118px;
+}
+.uni_content .news_image .scroll-wrapper  .scroll-block .block  img:hover {
+	border:1px solid navy;
+}
+.uni_content .news_image .scroll-down {
+	background:transparent url('images/down.png') no-repeat 0 0;
+    height: 16px;
+	margin:0 6px 0 6px;
+	width: 118px;
+}
+.uni_content .news_image .scroll-up {
+	background:transparent url('images/up.png') no-repeat 0 0;
+    height: 16px;
+	margin:0 6px 0 6px;
+	width: 118px;
+}
+/* NEWS TEXT */
+.uni_content .news_text {
+	float:left;
+	height:32px;
+	margin-top:4px;
+	overflow:hidden;
+	width:882px;
+}
+.uni_content .news_text .cycle {
+	float:left;
+	height:30px;
+	margin:1px;
+	overflow:hidden;
+	width:860px;
+}
+.uni_content .news_text .cycle a {
+	color:#616161;
+	display:block;
+	margin-top:9px;
+	overflow:hidden;
+}
+.uni_content .news_text .cycle-next {
+	float:right;
+}
+.uni_content .news_text .cycle-prev {
+	float:right;
+}
+/* SECOND SECTION */
+.uni_content .second_section {
+	float:left;
+	margin-top:4px;
+	padding:0 1px 0 1px;
+	width:880px;
+}
+.rounded {
+	padding:4px;
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.uni_content .second_section div.rounded {
+	background-color:#D6E7FF;
+	float:left;
+	height:76px;
+	margin:1px;
+	overflow:hidden;
+	width:210px;
+}
+.uni_content .second_section div.rounded img {
+	float:left;
+}
+.uni_content .second_section div.rounded a {
+	color:#DF0909;
+	font-weight:bold;
+	margin:0 0 6px 0;
+	display:block;
+	text-decoration:none;
+}
+.uni_content .second_section div.rounded a:hover {
+	text-decoration:underline;
+}
+.uni_content .second_section div.rounded p {
+	color:#000066;
+	display:block;
+	margin:0;
+}
+/* THIRD SECTION */
+.uni_content .third_section {
+	float:left;
+	margin-top:4px;
+	text-align:center;
+	width:1024px;
+}
+.uni_content .third_section a {
+	color:#DF0909;
+	margin:6px;
+}
+/* ::::::::::::::::::::::::: END UNIVERSITY CONTENT :::::::::::::::::::::::: */
+
+/* :::::::::::::::::::::::: UNIVERSITY INFO CONTENT :::::::::::::::::::::::: */
+.uni_info_content {
+	margin-top:4px;
+	height:auto;
+	overflow:hidden;
+	width:1024px;
+}
+/* NIVO SLIDER */
+.uni_info_content .nivoSlider {
+	float:left;
+	height:300px;
+	margin:1px;
+	overflow:hidden;
+	width:880px;
+}
+/* NEWS IMAGE */
+.uni_info_content .news_image {
+	border:1px solid #ccc;
+	float:right;
+	padding:4px;
+	overflow:hidden;
+	width:130px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.uni_info_content .news_image a img {
+	border:1px solid #ccc;
+	margin:5px;
+	width:118px;
+}
+.uni_info_content .news_image a img:hover {
+	border:1px solid navy;
+}
+.uni_info_content .news_image .scroll-down {
+	background:transparent url('images/down.png') no-repeat 0 0;
+    height: 16px;
+	margin:0 6px 0 6px;
+	width: 118px;
+}
+.uni_info_content .news_image .scroll-up {
+	background:transparent url('images/up.png') no-repeat 0 0;
+    height: 16px;
+	margin:0 6px 0 6px;
+	width: 118px;
+}
+/* NEWS TEXT */
+.uni_info_content .news_text {
+	float:left;
+	height:32px;
+	margin-top:4px;
+	overflow:hidden;
+	width:882px;
+}
+.uni_info_content .news_text .cycle {
+	float:left;
+	height:30px;
+	margin:1px;
+	overflow:hidden;
+	width:860px;
+}
+.uni_info_content .news_text .cycle a {
+	color:#616161;
+	display:block;
+	margin-top:9px;
+	overflow:hidden;
+}
+.uni_info_content .news_text .cycle-next {
+	float:right;
+}
+.uni_info_content .news_text .cycle-prev {
+	float:right;
+}
+/* SECOND SECTION */
+.uni_info_content .second_section {
+	border:1px solid #ccc;
+	float:left;
+	margin-top:4px;
+	padding:4px;
+	width:180px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.uni_info_content .second_section h2 {
+	color:#D79B11;
+}
+.uni_info_content .second_section a {
+	background-color:#eee;
+	color:#333;
+	display:block;
+	font-weight:bold;
+	margin-bottom:8px;
+	padding:8px;
+}
+/* PANEL */
+.uni_info_content .panel{
+	float:left;
+	height:600px;
+	margin:4px;
+	width:682px;
+}
+/* :::::::::::::::::::::: END UNIVERSITY INFO CONTENT :::::::::::::::::::::: */
+
+/* :::::::::::::: LISTADO DE UNIDADES ADMINISTRATIVAS CONTENT :::::::::::::: */
+.lst_uni_adm_content {
+	margin:4px 2px 0 2px;
+	height:auto;
+	overflow:hidden;
+	width:1020px;
+}
+.lst_uni_adm_content h1 {
+	color:#DF0909;
+	margin:4px;
+	text-align:center;
+}
+.lst_uni_adm_content div.rounded {
+	background-color:#D6E7FF;
+	float:left;
+	height:100px;
+	margin:2px;
+	overflow:hidden;
+	width:498px;
+}
+.lst_uni_adm_content div.rounded img {
+	border:0;
+	float:left;
+	margin-right:6px;
+}
+.lst_uni_adm_content div.rounded input[type=submit]{
+	font:Verdana;
+	color:#13377B;
+	border-style:none;
+	background-color:#D6E7FF;
+	display:block;
+	text-align:left;
+	font-size:13px;
+	font-weight:bold;
+}
+.lst_uni_adm_content div.rounded input[type=submit]:hover{
+	color:#DF0909;
+}
+.lst_uni_adm_content div.rounded hr {
+	background-color:#13377B;
+	color:#13377B;
+	height:2px;
+	margin:4px;
+}
+.lst_uni_adm_content div.rounded p {
+	padding-top:5px;
+	text-align:justify;
+}
+/* ::::::::::::::::::::: END LIST OF FACULTIES CONTENT ::::::::::::::::::::: */
+/* :::::::::::::::::::::::::::: FACULTY CONTENT :::::::::::::::::::::::::::: */
+.fac_content {
+	margin-top:4px;
+	height:auto;
+	overflow:hidden;
+	width:1024px;
+}
+.fac_content .title {
+	color:#DF0909;
+	display:block;
+	margin:4px;
+	text-align:center;	
+}
+/* NIVO SLIDER */
+.fac_content .nivoSlider {
+	float:left;
+	height:120px;
+	margin:1px;
+	overflow:hidden;
+	width:1022px;
+}
+/* NEWS TEXT */
+.fac_content .news_text {
+	float:left;
+	height:32px;
+	margin-top:4px;
+	overflow:hidden;
+	width:1024px;
+}
+.fac_content .news_text .cycle {
+	float:left;
+	height:30px;
+	margin:1px;
+	overflow:hidden;
+	width:1002px;
+}
+.fac_content .news_text .cycle a {
+	color:#616161;
+	display:block;
+	margin-top:9px;
+	overflow:hidden;
+}
+.fac_content .news_text .cycle-next {
+	float:right;
+}
+.fac_content .news_text .cycle-prev {
+	float:right;
+}
+/* SECOND SECTION */
+.fac_content .second_section {
+	border:1px solid #ccc;
+	float:left;
+	margin-top:4px;
+	padding:4px;
+	width:180px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.fac_content .second_section h2 {
+	color:#D79B11;
+}
+.fac_content .second_section a {
+	background-color:#eee;
+	color:#333;
+	display:block;
+	font-weight:bold;
+	margin-bottom:8px;
+	padding:8px;
+}
+/* PANEL */
+.fac_content .panel {
+	float:left;
+	height:600px;
+	margin:4px;
+	width:682px;
+	/*CURVYCORNERS
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;*/
+}
+/* NEWS IMAGE */
+.fac_content .news_image {
+	border:1px solid #ccc;
+	float:left;
+	height:auto;
+	margin-top:4px;
+	overflow:hidden;
+	padding:4px;
+	width:130px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.fac_content .news_image img {
+	margin:5px;
+	border:1px solid #ccc;
+}
+.fac_content .news_image img:hover {
+	border:1px solid navy;
+}
+/* :::::::::::::::::::::::::: END FACULTY CONTENT :::::::::::::::::::::::::: */
+
+/* ::::::::::::::::::::::::::: EXTERNAL  STYLES :::::::::::::::::::::::::::: */
+.nivoSlider {
+	position:relative;
+}
+.nivoSlider img {
+	position:absolute;
+	top:0px;
+	left:0px;
+}
+/* If an image is wrapped in a link */
+.nivoSlider a.nivo-imageLink {
+	position:absolute;
+	top:0px;
+	left:0px;
+	width:100%;
+	height:100%;
+	border:0;
+	padding:0;
+	margin:0;
+	z-index:6;
+	display:none;
+}
+/* The slices and boxes in the Slider */
+.nivo-slice {
+	display:block;
+	position:absolute;
+	z-index:5;
+	height:100%;
+}
+.nivo-box {
+	display:block;
+	position:absolute;
+	z-index:5;
+}
+/* Caption styles */
+.nivo-caption {
+	position:absolute;
+	left:0px;
+	bottom:0px;
+	background:#000;
+	color:#fff;
+	opacity:0.8;
+	width:100%;
+	z-index:8;
+}
+.nivo-caption p {
+	padding:5px;
+	margin:0;
+}
+.nivo-caption a {
+	display:inline !important;
+}
+.nivo-html-caption {
+    display:none;
+}
+/* Direction nav styles (e.g. Next & Prev) */
+.nivo-directionNav a {
+	position:absolute;
+	top:45%;
+	z-index:9;
+	cursor:pointer;
+}
+.nivo-prevNav {
+	left:0px;
+}
+.nivo-nextNav {
+	right:0px;
+}
+/* Control nav styles (e.g. 1,2,3...) */
+.nivo-controlNav a {
+	position:relative;
+	z-index:9;
+	cursor:pointer;
+}
+.nivo-controlNav a.active {
+	font-weight:bold;
+}
+.theme-default .nivoSlider {
+	position:relative;
+	background:#fff url(images/loading.gif) no-repeat 50% 50%;
+	/*margin-bottom:50px;*/
+    -webkit-box-shadow:0px 1px 5px 0px #4a4a4a;
+	-moz-box-shadow:0px 1px 5px 0px #4a4a4a;
+	box-shadow:0px 1px 5px 0px #4a4a4a;
+	background-color: #fff;
+}
+.theme-default .nivoSlider img {
+	position:absolute;
+	top:0px;
+	left:0px;
+	display:none;
+}
+.theme-default .nivoSlider a {
+	border:0;
+	display:block;
+}
+.theme-default .nivo-controlNav {
+	position:absolute;
+	left:50%;
+	bottom:-42px;
+    margin-left:-40px;
+}
+.theme-default .nivo-controlNav a {
+	display:block;
+	width:22px;
+	height:22px;
+	background:url(images/bullets.png) no-repeat;
+	text-indent:-9999px;
+	border:0;
+	margin-right:3px;
+	float:left;
+}
+.theme-default .nivo-controlNav a.active {
+	background-position:0 -22px;
+}
+.theme-default .nivo-directionNav a {
+	display:block;
+	width:30px;
+	height:30px;
+	background:url(images/arrows.png) no-repeat;
+	text-indent:-9999px;
+	border:0;
+}
+.theme-default a.nivo-nextNav {
+	background-position:-30px 0;
+	right:15px;
+}
+.theme-default a.nivo-prevNav {
+	left:15px;
+}
+.theme-default .nivo-caption {
+    font-family:Helvetica, Arial, sans-serif;
+}
+.theme-default .nivo-caption a {
+    color:#fff;
+    border-bottom:1px dotted #fff;
+}
+.theme-default .nivo-caption a:hover {
+    color:#fff;
+}
+/* ::::::::::::::::::::::::: END EXTERNAL  STYLES :::::::::::::::::::::::::: */
+/* ::::::::::::::::::::::: LISTADO DE UNIDADES PARA GACETA CONTENT ::::::::::::::::::::::: */
+.lst_gac_content {
+	margin:4px 2px 0 2px;
+	height:auto;
+	overflow:hidden;
+	width:1020px;
+}
+.lst_gac_content h1 {
+	color:#DF0909;
+	margin:4px;
+	text-align:center;
+}
+.lst_gac_content div.rounded {
+	background-color:#D6E7FF;
+	height:auto;
+	margin:4px;
+	overflow:hidden;
+	width:1004px;
+}
+.lst_gac_content div.rounded a img {
+	border:0px;
+	float:left;
+	margin:5px 4px 0 0;
+}
+.lst_gac_content div.rounded a {
+	color:#13377B;
+	display:block;
+	font-size:14px;
+	margin:4px;
+	padding:10px;
+}
+.lst_gac_content div.rounded a:hover {
+	text-decoration:none;
+	font-weight:bold;
+}
+/* ::::::::::::::::::::: END LIST OF FACULTIES CONTENT ::::::::::::::::::::: */
+
+/* ::::::::::::::::::::::: GACETA CONTENT ::::::::::::::::::::::: */
+.gac_content {
+	margin:4px 2px 0 2px;
+	height:auto;
+	overflow:hidden;
+	/*text-align:center;*/
+	width:1020px;
+}
+.gac_content h1 {
+	color:#DF0909;
+	margin:4px;
+	text-align:center;
+}
+.gac_content div {
+	background-color:#D6E7FF;
+	height:auto;
+	margin:4px;
+	overflow:hidden;
+	width:1012px;
+}
+.gac_content #resultados table {
+	margin:10px 4px 4px 4px;
+	width:1004px;
+}
+.gac_content #resultados table tr th {
+	background-color:#DF0909;
+	color:#FFF;
+	padding:4px;
+}
+.gac_content #resultados table tr td {
+	text-align:justify;
+	padding:5px;
+}
+.gac_content #resultados table tr td a {
+	color:#13377B;
+}
+.gac_content #resultados table tr td a:hover {
+	text-decoration:none;
+}
+.gac_content #resultados table tr {
+	background-color:#B0D1FF;
+}
+.gac_content #resultados table tr:hover {
+	background-color:#F2F8FF;
+}
+/* ::::::::::::::::::::: END GACETA CONTENT ::::::::::::::::::::: */
+
+/* ::::::::::::::::::::::: CONSULTA DE DATOS CONTENT ::::::::::::::::::::::: */
+.cons_content {
+	margin-top:4px;
+	height:auto;
+	overflow:hidden;
+	width:1024px;
+}
+.cons_content .title {
+	color:#DF0909;
+	display:block;
+	margin:4px;
+	text-align:center;	
+}
+/* NIVO SLIDER */
+.cons_content .nivoSlider {
+	float:left;
+	height:120px;
+	margin:1px;
+	overflow:hidden;
+	width:1022px;
+}
+/* NEWS TEXT */
+.cons_content .news_text {
+	float:left;
+	height:32px;
+	margin-top:4px;
+	overflow:hidden;
+	width:1024px;
+}
+.cons_content .news_text .cycle {
+	float:left;
+	height:30px;
+	margin:1px;
+	overflow:hidden;
+	width:1002px;
+}
+.cons_content .news_text .cycle a {
+	color:#616161;
+	display:block;
+	margin-top:9px;
+	overflow:hidden;
+}
+.cons_content .news_text .cycle-next {
+	float:right;
+}
+.cons_content .news_text .cycle-prev {
+	float:right;
+}
+/* SECOND SECTION */
+.cons_content .second_section {
+	border:1px solid #ccc;
+	float:left;
+	margin-top:4px;
+	padding:4px;
+	width:180px;
+	/*CURVYCORNERS*/
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+}
+.cons_content .second_section h2 {
+	color:#D79B11;
+}
+.cons_content .second_section a {
+	background-color:#eee;
+	color:#333;
+	display:block;
+	font-weight:bold;
+	margin-bottom:8px;
+	padding:8px;
+}
+/* PANEL */
+.cons_content .panel {
+	float:left;
+	height:600px;
+	margin:4px;
+	width:822px;
+	/*CURVYCORNERS
+	border-radius:10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;*/
+}
+/* :::::::::::::::::::: FIN CONSULTA DE DATOS CONTENT :::::::::::::::::::::: */
+
+/* ::::::::::::::::::::: LOGIN CONTENT ::::::::::::::::::::::: */
+.login  {
+	position:absolute;
+	background-color:#13377B;
+	border:3px solid #CCC;
+	color:#FFF;
+	height:auto;
+	top:50%;
+	left:50%;
+	margin-top:-180px;
+	margin-left:-185px;
+	width:370px;
+}
+.login h1 {
+	margin:0;
+	text-align:center;
+	padding:10px 0 10px 0;
+}
+.login form {
+	margin:16px;
+	display:block;
+}
+.login form img {
+	float:right;
+	border:0;
+}
+.login form label {
+	display:block;
+	font-weight:bold;
+}
+.login form select {
+	margin:2px 0 10px 0;
+	width:186px;
+}
+.login form input {
+	margin:2px 0 10px 0;
+	width:180px;
+}
+.login a {
+	color:#FFF;
+	display:block;
+	padding:10px 10px 10px 20px;
+	text-decoration:none;
+}
+.login a:hover {
+	font-weight:bold;
+	padding-left:18px;
+}
+/* ::::::::::::::::::: LOGIN CONTENT ::::::::::::::::::::: */
